@@ -1,0 +1,13 @@
+{
+  "interviewFlow": {
+    "positionName": "Senior Full-Stack Engineer",
+    "interviewFlow": {
+      "description": "Standard development interview process",
+      "interviewSteps": [
+        { "id": 1, "name": "Initial Screening", "orderIndex": 1 },
+        { "id": 2, "name": "Technical Interview", "orderIndex": 2 },
+        { "id": 3, "name": "Manager Interview", "orderIndex": 3 }
+      ]
+    }
+  }
+}

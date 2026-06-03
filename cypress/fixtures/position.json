@@ -1,0 +1,12 @@
+{
+  "seniorFullStack": {
+    "id": 1,
+    "title": "Senior Full-Stack Engineer",
+    "status": "Open"
+  },
+  "dataScientist": {
+    "id": 2,
+    "title": "Data Scientist",
+    "status": "Open"
+  }
+}

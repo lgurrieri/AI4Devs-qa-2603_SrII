@@ -102,12 +102,13 @@ const AddCandidateForm = () => {
         <Container className="mt-5">
             <h1 className="mb-4">Agregar Candidato</h1>
             <Card className="shadow p-4">
-                <Form onSubmit={handleSubmit}>
+                <Form data-testid="add-candidate-form" onSubmit={handleSubmit}>
                     <Row>
                         <Col md={6}>
                             <Form.Group controlId="firstName">
                                 <Form.Label>Nombre</Form.Label>
                                 <Form.Control
+                                    data-testid="input-firstName"
                                     type="text"
                                     name="firstName"
                                     required
@@ -118,6 +119,7 @@ const AddCandidateForm = () => {
                             <Form.Group controlId="lastName">
                                 <Form.Label>Apellido</Form.Label>
                                 <Form.Control
+                                    data-testid="input-lastName"
                                     type="text"
                                     name="lastName"
                                     required
@@ -128,6 +130,7 @@ const AddCandidateForm = () => {
                             <Form.Group controlId="email">
                                 <Form.Label>Correo Electrónico</Form.Label>
                                 <Form.Control
+                                    data-testid="input-email"
                                     type="email"
                                     name="email"
                                     required
@@ -138,6 +141,7 @@ const AddCandidateForm = () => {
                             <Form.Group controlId="phone">
                                 <Form.Label>Teléfono</Form.Label>
                                 <Form.Control
+                                    data-testid="input-phone"
                                     type="tel"
                                     name="phone"
                                     onChange={(e) => setCandidate({ ...candidate, phone: e.target.value })}
@@ -269,9 +273,9 @@ const AddCandidateForm = () => {
                             ))}
                         </Col>
                     </Row>
-                    <Button type="submit" className="btn btn-primary btn-block shadow-sm mt-5">Enviar</Button>
-                    {error && <Alert variant="danger" className="mt-3">{error}</Alert>}
-                    {successMessage && <Alert variant="success" className="mt-3">{successMessage}</Alert>}
+                    <Button data-testid="btn-submit" type="submit" className="btn btn-primary btn-block shadow-sm mt-5">Enviar</Button>
+                    {error && <Alert data-testid="alert-error" variant="danger" className="mt-3">{error}</Alert>}
+                    {successMessage && <Alert data-testid="alert-success" variant="success" className="mt-3">{successMessage}</Alert>}
                 </Form>
             </Card>
         </Container>

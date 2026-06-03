@@ -1,0 +1,28 @@
+{
+  "firstName": "Test",
+  "lastName": "User",
+  "email": "test.user@example.com",
+  "phone": "666111222",
+  "address": "Calle Falsa 123",
+  "educations": [
+    {
+      "institution": "UBA",
+      "title": "Ingeniería Informática",
+      "startDate": "2015-01-01",
+      "endDate": "2020-12-31"
+    }
+  ],
+  "workExperiences": [
+    {
+      "company": "Tech Corp",
+      "position": "Developer",
+      "description": "Desarrollo de software",
+      "startDate": "2021-01-01",
+      "endDate": "2024-01-01"
+    }
+  ],
+  "cv": {
+    "filePath": "/uploads/test.pdf",
+    "fileType": "application/pdf"
+  }
+}
